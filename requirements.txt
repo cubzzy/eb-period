@@ -14,4 +14,5 @@ pyerfa==2.0.1.5
 pyparsing==3.3.3
 python-dateutil==4.0.0
 PyYAML==6.0.3
+scipy==1.18.1
 tzdata==2026.6

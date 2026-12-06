@@ -14,6 +14,10 @@ Takes all the light curve data and automatically computes the periods, 2 times t
 
 Makes a histogram of the periods based on spectral class and a histogram of the randomly selected binaries' periods. 
 
+**skew_simple.py**
+
+Calculates the skew of both the random and known spectral type binaries (with log-period) as well as the uncertainties, p-values, and difference between the two.
+
 **Note** 
 
 The plots show the pipeline's chosen period, but we hand-picked six periods (B Data6, 10, 15, 18, and 25, plus G Data29) which differed from the plots by 2 times the period because Lomb-Scargle had trouble differentiating the primary and secondary eclipses. 
